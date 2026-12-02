@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<!-- Khai báo tài liệu HTML5 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 4.4 - CSS Selectors</title>
+
+    <style>
+        /* ELEMENT SELECTOR:
+           Chọn tất cả thẻ p và đổi màu chữ thành xanh */
+        p {
+            color: blue;
+        }
+
+        /* CLASS SELECTOR:
+           Dấu chấm (.) dùng để chọn phần tử có class="highlight" */
+        .highlight {
+            background-color: yellow;
+        }
+
+        /* ID SELECTOR:
+           Dấu thăng (#) dùng để chọn phần tử có id="title" */
+        #title {
+            color: red;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Phần tử được chọn bằng ID selector -->
+    <h1 id="title">Learning CSS Selectors</h1>
+
+    <!-- Phần tử được chọn bằng Element selector -->
+    <p>This paragraph uses an element selector.</p>
+
+    <!-- Phần tử được chọn bằng Class selector -->
+    <p class="highlight">This paragraph uses a class selector.</p>
+
+    <!-- Có thể kết hợp Element selector và Class selector -->
+    <p class="highlight">This is another highlighted paragraph.</p>
+
+</body>
+</html>

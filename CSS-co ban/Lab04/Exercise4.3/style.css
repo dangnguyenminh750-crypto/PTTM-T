@@ -1,0 +1,14 @@
+/* Chọn tất cả thẻ h1 và đổi màu chữ thành xanh dương */
+h1 {
+    color: blue;
+}
+
+/* Chọn tất cả thẻ p và đổi màu nền thành vàng */
+p {
+    background-color: yellow;
+}
+
+/* Chọn tất cả thẻ h2 và đổi màu chữ thành đỏ */
+h2 {
+    color: red;
+}

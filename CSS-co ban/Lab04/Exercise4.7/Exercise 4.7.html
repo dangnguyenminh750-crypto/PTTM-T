@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<!-- Khai báo tài liệu HTML5 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 4.7 - Contextual Selectors</title>
+
+    <style>
+        /* DESCENDANT SELECTOR:
+           Chọn tất cả thẻ p nằm bên trong thẻ div,
+           dù p nằm trực tiếp hay nằm sâu hơn bên trong div */
+        div p {
+            color: blue;
+        }
+
+        /* CHILD SELECTOR:
+           Dấu > chỉ chọn thẻ p là con trực tiếp của div */
+        div > p {
+            background-color: lightyellow;
+        }
+
+        /* ADJACENT SIBLING SELECTOR:
+           Chọn thẻ p đứng ngay sau thẻ h2 và cùng cấp với h2 */
+        h2 + p {
+            color: red;
+            font-weight: bold;
+        }
+
+        /* GENERAL SIBLING SELECTOR:
+           Chọn tất cả thẻ p đứng sau h2 và cùng cấp với h2 */
+        h2 ~ p {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS Contextual Selectors</h1>
+
+    <div>
+        <!-- p là con trực tiếp của div -->
+        <p>Paragraph inside div.</p>
+
+        <section>
+            <!-- p nằm bên trong div nhưng không phải con trực tiếp -->
+            <p>Paragraph inside section.</p>
+        </section>
+    </div>
+
+    <h2>Sibling Selectors</h2>
+
+    <!-- p đứng ngay sau h2 -->
+    <p>First paragraph after h2.</p>
+
+    <!-- p cùng cấp và cũng đứng sau h2 -->
+    <p>Second paragraph after h2.</p>
+
+</body>
+</html>

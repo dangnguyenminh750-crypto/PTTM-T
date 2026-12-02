@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<!-- Khai báo tài liệu HTML5 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 4.5 - Attribute Selectors</title>
+
+    <style>
+        /* Chọn các thẻ input có thuộc tính type="text" */
+        input[type="text"] {
+            border: 2px solid blue;
+            padding: 8px;
+        }
+
+        /* Chọn các thẻ input có thuộc tính type="password" */
+        input[type="password"] {
+            border: 2px solid red;
+            padding: 8px;
+        }
+
+        /* Chọn các thẻ a có thuộc tính target */
+        a[target] {
+            color: green;
+        }
+
+        /* Chọn các thẻ a có href bắt đầu bằng "https" */
+        a[href^="https"] {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS Attribute Selectors</h1>
+
+    <!-- Input có type="text" -->
+    <p>Username:</p>
+    <input type="text" placeholder="Enter username">
+
+    <!-- Input có type="password" -->
+    <p>Password:</p>
+    <input type="password" placeholder="Enter password">
+
+    <!-- Liên kết có thuộc tính target -->
+    <p>
+        <a href="https://www.google.com" target="_blank">
+            Visit Google
+        </a>
+    </p>
+
+    <!-- Liên kết không có thuộc tính target -->
+    <p>
+        <a href="https://www.wikipedia.org">
+            Visit Wikipedia
+        </a>
+    </p>
+
+</body>
+</html>

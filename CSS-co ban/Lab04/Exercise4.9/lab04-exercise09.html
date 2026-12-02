@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<!-- Khai báo tài liệu HTML5 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 4.9 - CSS Box Model</title>
+
+    <style>
+        /* CSS RESET:
+           Xóa margin và padding mặc định của trình duyệt */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Định dạng toàn bộ trang */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            padding: 30px;
+        }
+
+        /* Tạo một hộp nội dung */
+        .box {
+            width: 300px;
+
+            /* CONTENT: Khoảng không dành cho nội dung */
+            height: 150px;
+
+            /* PADDING: Khoảng cách từ nội dung đến đường viền */
+            padding: 20px;
+
+            /* BORDER: Đường viền bao quanh hộp */
+            border: 5px solid blue;
+
+            /* MARGIN: Khoảng cách bên ngoài đường viền */
+            margin: 30px;
+
+            background-color: lightyellow;
+        }
+
+        h1 {
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS Box Model</h1>
+
+    <!-- Hộp minh họa các thành phần của Box Model -->
+    <div class="box">
+        This is the content inside the box.
+    </div>
+
+</body>
+</html>

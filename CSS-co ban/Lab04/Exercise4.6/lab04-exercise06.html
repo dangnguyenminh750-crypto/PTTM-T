@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<!-- Khai báo tài liệu HTML5 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 4.6 - Pseudo Selectors and Lists</title>
+
+    <style>
+        /* Định dạng danh sách điều hướng */
+        ul {
+            list-style-type: none; /* Loại bỏ dấu chấm đầu dòng */
+            padding: 0;             /* Xóa khoảng cách bên trong */
+        }
+
+        /* Hiển thị các mục danh sách trên cùng một hàng */
+        li {
+            display: inline-block;
+            margin-right: 20px;
+        }
+
+        /* LINK: Trạng thái liên kết bình thường */
+        a:link {
+            color: blue;
+            text-decoration: none; /* Bỏ gạch chân */
+        }
+
+        /* VISITED: Liên kết đã từng được truy cập */
+        a:visited {
+            color: purple;
+        }
+
+        /* HOVER: Khi đưa chuột lên liên kết */
+        a:hover {
+            color: red;
+            text-decoration: underline;
+        }
+
+        /* ACTIVE: Khi đang nhấn chuột vào liên kết */
+        a:active {
+            color: orange;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS Pseudo Selectors and Lists</h1>
+
+    <!-- Danh sách điều hướng -->
+    <ul>
+        <li><a href="https://www.google.com">Google</a></li>
+        <li><a href="https://www.wikipedia.org">Wikipedia</a></li>
+        <li><a href="https://www.youtube.com">YouTube</a></li>
+    </ul>
+
+</body>
+</html>

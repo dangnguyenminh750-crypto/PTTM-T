@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<!-- Khai báo tài liệu HTML5 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 4.11 - CSS Font Sizes</title>
+
+    <style>
+        /* Thiết lập kích thước chữ mặc định cho trang */
+        html {
+            font-size: 16px;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        /* PX: Kích thước chữ được xác định bằng pixel */
+        .text-px {
+            font-size: 20px;
+        }
+
+        /* REM: Kích thước dựa trên font-size của phần tử gốc html.
+           1rem = 16px vì html đang có font-size: 16px */
+        .text-rem {
+            font-size: 1.5rem;
+        }
+
+        /* EM: Kích thước dựa trên font-size của phần tử cha */
+        .container {
+            font-size: 20px;
+        }
+
+        .text-em {
+            font-size: 1.5em;
+        }
+
+        /* PERCENTAGE: Kích thước tính theo phần trăm font-size cha */
+        .text-percent {
+            font-size: 120%;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS Font Sizes</h1>
+
+    <!-- Minh họa kích thước chữ bằng px -->
+    <p class="text-px">This text uses 20px.</p>
+
+    <!-- Minh họa kích thước chữ bằng rem -->
+    <p class="text-rem">This text uses 1.5rem.</p>
+
+    <!-- Minh họa kích thước chữ bằng em -->
+    <div class="container">
+        <p class="text-em">This text uses 1.5em.</p>
+    </div>
+
+    <!-- Minh họa kích thước chữ bằng phần trăm -->
+    <div class="container">
+        <p class="text-percent">This text uses 120%.</p>
+    </div>
+
+</body>
+</html>

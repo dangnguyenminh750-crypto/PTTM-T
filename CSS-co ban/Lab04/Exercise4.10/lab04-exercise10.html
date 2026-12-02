@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<!-- Khai báo tài liệu HTML5 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 4.10 - Background Style</title>
+
+    <style>
+        /* Định dạng toàn bộ trang */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            padding: 20px;
+        }
+
+        /* Thiết lập màu nền cho hộp */
+        .box-color {
+            width: 400px;
+            height: 120px;
+            background-color: lightblue;
+            margin-bottom: 20px;
+            padding: 15px;
+        }
+
+        /* Thiết lập hình nền cho hộp */
+        .box-image {
+            width: 400px;
+            height: 200px;
+
+            /* Đường dẫn đến hình ảnh trong thư mục images */
+            background-image: url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800");
+
+            /* Không lặp lại hình nền */
+            background-repeat: no-repeat;
+
+            /* Căn hình nền vào giữa */
+            background-position: center;
+
+            /* Phủ kín toàn bộ hộp */
+            background-size: cover;
+        }
+
+        /* Minh họa vị trí hình nền */
+        .box-position {
+            width: 400px;
+            height: 200px;
+            background-image: url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800");
+            background-repeat: no-repeat;
+            background-position: right bottom;
+            background-size: 150px;
+            background-color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS Background Style</h1>
+
+    <!-- Hộp sử dụng màu nền -->
+    <h2>1. Background Color</h2>
+    <div class="box-color">
+        This box uses background-color.
+    </div>
+
+    <!-- Hộp sử dụng hình nền -->
+    <h2>2. Background Image</h2>
+    <div class="box-image"></div>
+
+    <!-- Hộp minh họa background-position -->
+    <h2>3. Background Position</h2>
+    <div class="box-position"></div>
+
+</body>
+</html>

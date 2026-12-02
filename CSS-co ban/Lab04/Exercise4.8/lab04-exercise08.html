@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<!-- Khai báo tài liệu HTML5 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 4.8 - CSS Cascade</title>
+
+    <style>
+        /* ELEMENT SELECTOR: Độ ưu tiên thấp */
+        h1 {
+            color: blue;
+        }
+
+        /* CLASS SELECTOR: Ưu tiên cao hơn Element */
+        .title {
+            color: green;
+        }
+
+        /* ID SELECTOR: Ưu tiên cao hơn Class */
+        #main-title {
+            color: red;
+        }
+
+        /* Cùng selector .description:
+           Quy tắc khai báo sau sẽ ghi đè quy tắc trước */
+        .description {
+            color: blue;
+        }
+
+        .description {
+            color: orange;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Phần tử có cả class và id.
+         Màu đỏ được áp dụng vì ID selector có độ ưu tiên cao nhất
+         trong ba selector đang xét. -->
+    <h1 class="title" id="main-title">
+        Learning CSS Cascade
+    </h1>
+
+    <!-- Cả hai quy tắc .description đều áp dụng.
+         Quy tắc xuất hiện sau có màu cam nên được ưu tiên. -->
+    <p class="description">
+        CSS determines which style rule will be applied.
+    </p>
+
+</body>
+</html>

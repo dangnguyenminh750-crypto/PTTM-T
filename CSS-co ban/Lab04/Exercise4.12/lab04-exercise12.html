@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<!-- Khai báo tài liệu HTML5 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 4.12 - CSS Fonts</title>
+
+    <!-- Kết nối Google Fonts để sử dụng phông chữ Roboto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Tải phông chữ Roboto từ Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+          rel="stylesheet">
+
+    <style>
+        /* Định dạng phông chữ mặc định cho toàn bộ trang */
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        /* Sử dụng phông chữ Georgia */
+        .font-georgia {
+            font-family: Georgia, serif;
+        }
+
+        /* Sử dụng phông chữ Courier New */
+        .font-courier {
+            font-family: "Courier New", monospace;
+        }
+
+        /* Sử dụng phông chữ Roboto từ Google Fonts */
+        .font-roboto {
+            font-family: "Roboto", sans-serif;
+        }
+
+        /* Làm chữ đậm */
+        .bold-text {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS Fonts</h1>
+
+    <!-- Văn bản sử dụng Arial -->
+    <p>This text uses Arial font.</p>
+
+    <!-- Văn bản sử dụng Georgia -->
+    <p class="font-georgia">
+        This text uses Georgia font.
+    </p>
+
+    <!-- Văn bản sử dụng Courier New -->
+    <p class="font-courier">
+        This text uses Courier New font.
+    </p>
+
+    <!-- Văn bản sử dụng Roboto -->
+    <p class="font-roboto">
+        This text uses Roboto font.
+    </p>
+
+    <!-- Văn bản sử dụng Roboto và in đậm -->
+    <p class="font-roboto bold-text">
+        This text uses bold Roboto font.
+    </p>
+
+</body>
+</html>

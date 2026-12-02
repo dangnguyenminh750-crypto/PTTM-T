@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Cơ Bản - Lab 04</title>
+
+    <style>
+        /* Thiết lập chung cho toàn bộ trang */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Phần đầu trang */
+        header {
+            background-color: #1769aa;
+            color: white;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        header h1 {
+            margin-bottom: 10px;
+        }
+
+        /* Nội dung chính */
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .section {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #1769aa;
+            margin-bottom: 15px;
+        }
+
+        /* Danh sách bài tập */
+        .exercise-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 12px;
+        }
+
+        .exercise-list a {
+            display: block;
+            padding: 15px;
+            background-color: #eaf3fb;
+            color: #1769aa;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        /* Hiệu ứng khi di chuột vào liên kết */
+        .exercise-list a:hover {
+            background-color: #1769aa;
+            color: white;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Phần tiêu đề trang -->
+    <header>
+        <h1>CSS CƠ BẢN - LAB 04</h1>
+        <p>Phát triển ứng dụng Thương mại điện tử</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Thông tin sinh viên -->
+        <section class="section">
+            <h2>Thông tin sinh viên</h2>
+
+            <p><strong>Họ và tên:</strong>Nguyễn Minh Đăng</p>
+            <p><strong>Mã số sinh viên:</strong> </p>
+            <p><strong>Lớp học phần:</strong> </p>
+            <p><strong>GitHub:</strong>
+                <a href="https://github.com/USERNAME" target="_blank">
+                    Trang GitHub cá nhân
+                </a>
+            </p>
+        </section>
+
+        <!-- Giới thiệu bài thực hành -->
+        <section class="section">
+            <h2>Giới thiệu bài thực hành</h2>
+
+            <p>
+                Lab 04 giúp sinh viên tìm hiểu và thực hành các kiến thức
+                cơ bản về CSS. Thông qua các bài tập, sinh viên có thể
+                định dạng nội dung HTML, thay đổi màu sắc, kiểu chữ,
+                bố cục và cải thiện giao diện website.
+            </p>
+        </section>
+
+        <!-- Danh sách 13 bài tập -->
+        <section class="section">
+            <h2>Danh sách bài thực hành</h2>
+
+            <div class="exercise-list">
+                <a href="Lab04/Exercise4.1/lab04-exercise01.html">
+                    Exercise 4.1 - Adding Styles
+                </a>
+
+                <a href="Lab04/Exercise4.2/lab04-exercise02.html">
+                    Exercise 4.2 - Embedded Style Sheets
+                </a>
+
+                <a href="Lab04/Exercise4.3/lab04-exercise03.html">
+                    Exercise 4.3 - External Style Sheets
+                </a>
+
+                <a href="Lab04/Exercise4.4/lab04-exercise04.html">
+                    Exercise 4.4 - Selectors
+                </a>
+
+                <a href="Lab04/Exercise4.5/lab04-exercise05.html">
+                    Exercise 4.5 - Attribute Selectors
+                </a>
+
+                <a href="Lab04/Exercise4.6/lab04-exercise06.html">
+                    Exercise 4.6 - Pseudo Selectors
+                </a>
+
+                <a href="Lab04/Exercise4.7/lab04-exercise07.html">
+                    Exercise 4.7 - Contextual Selectors
+                </a>
+
+                <a href="Lab04/Exercise4.8/lab04-exercise08.html">
+                    Exercise 4.8 - CSS Cascade
+                </a>
+
+                <a href="Lab04/Exercise4.9/lab04-exercise09.html">
+                    Exercise 4.9 - Box Model
+                </a>
+
+                <a href="Lab04/Exercise4.10/lab04-exercise10.html">
+                    Exercise 4.10 - Background Style
+                </a>
+
+                <a href="Lab04/Exercise4.11/lab04-exercise11.html">
+                    Exercise 4.11 - Font Sizes
+                </a>
+
+                <a href="Lab04/Exercise4.12/lab04-exercise12.html">
+                    Exercise 4.12 - CSS Fonts
+                </a>
+
+                <a href="Lab04/Exercise4.13/lab04-exercise13.html">
+                    Exercise 4.13 - CSS Paragraphs
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>CSS Basic Lab 04 - 2026</p>
+    </footer>
+
+</body>
+</html>
