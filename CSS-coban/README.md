@@ -2,11 +2,11 @@
 
 ## 1. Thông tin sinh viên
 
-- **Họ và tên:** [Nhập họ và tên]
-- **Mã số sinh viên:** [Nhập MSSV]
-- **Lớp học phần:** [Nhập lớp học phần]
+- **Họ và tên:** Nguyễn Minh Đăng
+- **Mã số sinh viên:** 87243020288
+- **Lớp học phần:** 26C3INF50902701
 - **Môn học:** Phát triển ứng dụng Thương mại điện tử
-- **GitHub Repository:** [Dán link repository]
+- **GitHub Repository:** https://github.com/dangnguyenminh750-crypto/PTTM-T
 
 ## 2. Giới thiệu
 
@@ -30,19 +30,19 @@ CSS-CoBan/
 ├── README.md
 │
 └── Lab04/
-    ├── Exercise4.1/
-    ├── Exercise4.2/
-    ├── Exercise4.3/
-    ├── Exercise4.4/
-    ├── Exercise4.5/
-    ├── Exercise4.6/
-    ├── Exercise4.7/
-    ├── Exercise4.8/
-    ├── Exercise4.9/
-    ├── Exercise4.10/
-    ├── Exercise4.11/
-    ├── Exercise4.12/
-    └── Exercise4.13/
+    ├── Exercise4.1
+    ├── Exercise4.2
+    ├── Exercise4.3
+    ├── Exercise4.4
+    ├── Exercise4.5
+    ├── Exercise4.6
+    ├── Exercise4.7
+    ├── Exercise4.8
+    ├── Exercise4.9
+    ├── Exercise4.10
+    ├── Exercise4.11
+    ├── Exercise4.12
+    └── Exercise4.13
 ```
 
 ## 5. Nội dung các bài thực hành
