@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 24px;
+    color: #222;
+}
+
+.demo-form {
+    max-width: 360px;
+    padding: 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+}
+
+.form-row {
+    margin-bottom: 12px;
+}
+
+.form-row label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: bold;
+}
+
+.form-row input {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    border: 1px solid #94a3b8;
+    border-radius: 4px;
+}

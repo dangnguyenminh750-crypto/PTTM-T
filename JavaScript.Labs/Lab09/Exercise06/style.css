@@ -1,0 +1,19 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 24px;
+    color: #222;
+}
+
+.movingDiv {
+    background-color: #eff6ff;
+    border: 1px solid #3b82f6;
+    border-radius: 6px;
+    padding: 14px;
+    margin-bottom: 10px;
+    max-width: 260px;
+    cursor: pointer;
+}
+
+.movingDiv:hover {
+    background-color: #dbeafe;
+}

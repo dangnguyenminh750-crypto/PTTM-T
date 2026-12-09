@@ -1,0 +1,16 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 24px;
+    color: #222;
+}
+
+.panel {
+    width: 360px;
+    height: 150px;
+    padding: 18px;
+    background-color: #eff6ff;
+    border: 2px solid #3b82f6;
+    border-radius: 8px;
+    cursor: crosshair;
+    user-select: none;
+}

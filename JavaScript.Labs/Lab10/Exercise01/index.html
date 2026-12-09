@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 10.1 – Set Up jQuery</title>
+    <!-- Nạp thư viện jQuery từ CDN -->
+    <script src="https://code.jquery.com/jquery-3.1.1.min.js"></script>
+    <script type="text/javascript">
+        // Kiểm tra nếu CDN không tải được thì nạp bản cục bộ dự phòng
+        window.jQuery || document.write('<script src="js/jquery-3.1.1.min.js"><\/script>');
+    </script>
+</head>
+<body>
+    <h1>Exercise 10.1 – Set Up jQuery</h1>
+    <p id="status">Đang kiểm tra thư viện jQuery...</p>
+
+    <p><a href="../../index.html">&larr; Quay lại trang chủ</a></p>
+
+    <script>
+        if (window.jQuery) {
+            $("#status").html("jQuery đã được nạp thành công! Phiên bản: <strong>" + $.fn.jquery + "</strong>");
+        } else {
+            document.getElementById("status").textContent = "Không thể nạp jQuery.";
+        }
+    </script>
+</body>
+</html>

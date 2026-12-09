@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Labs – Cosmic Portal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Hiệu ứng bầu trời sao và tinh vân -->
+    <canvas id="starfield" aria-hidden="true"></canvas>
+    <div class="nebula nebula-one" aria-hidden="true"></div>
+    <div class="nebula nebula-two" aria-hidden="true"></div>
+
+    <div class="page-wrapper">
+        <header class="hero">
+            <div class="container hero-inner">
+                <div class="hero-content">
+                    <span class="hero-tag">&#10022; Hành trình Khám phá JavaScript</span>
+                    <h1>JavaScript Labs</h1>
+                    <p class="subtitle">
+                        Không gian tổng hợp các bài thực hành Lập trình Web từ nền tảng ngôn ngữ, thao tác DOM &amp; Events đến thư viện jQuery.
+                    </p>
+                    <div class="stats-row">
+                        <div class="stat-pill"><strong>3</strong> Labs</div>
+                        <div class="stat-pill"><strong>29</strong> Exercises</div>
+                        <div class="stat-pill">HTML &bull; CSS &bull; JS &bull; jQuery</div>
+                    </div>
+                </div>
+
+                <aside class="student-card">
+                    <div class="student-card-title">&#9733; Hồ sơ phi hành gia</div>
+                    <div class="student-row">
+                        <span>Họ và tên:</span>
+                        <strong>[Nguyễn Minh Đăng]</strong>
+                    </div>
+                    <div class="student-row">
+                        <span>MSSV:</span>
+                        <strong>[87243020288]</strong>
+                    </div>
+                    <div class="student-row">
+                        <span>Lớp học phần:</span>
+                        <strong>[26C3INF50902701]</strong>
+                    </div>
+                </aside>
+            </div>
+        </header>
+
+        <nav class="toolbar-wrap">
+            <div class="container toolbar">
+                <div class="nav-pills">
+                    <button type="button" class="nav-pill nav-lab08" data-target="lab08">Lab 08 (11)</button>
+                    <button type="button" class="nav-pill nav-lab09" data-target="lab09">Lab 09 (8)</button>
+                    <button type="button" class="nav-pill nav-lab10" data-target="lab10">Lab 10 (10)</button>
+                    <button type="button" class="nav-pill nav-lessons" data-target="lessons">Bài học rút ra</button>
+                </div>
+                <div class="search-box">
+                    <input type="text" id="exerciseSearch" placeholder="Tìm nhanh bài tập (vd: 8.7, DOM, animation...)" aria-label="Tìm kiếm bài tập">
+                </div>
+            </div>
+        </nav>
+
+        <main class="container main-content">
+            <p class="section-hint">Nhấn vào từng Lab bên dưới để mở hoặc thu gọn danh sách bài tập chi tiết.</p>
+
+            <!-- LAB 08 -->
+            <section class="lab-card lab08-card is-open" id="lab08">
+                <button type="button" class="lab-toggle" aria-expanded="true" aria-controls="lab08-panel">
+                    <div class="lab-header-left">
+                        <span class="lab-orbit lab08-orbit">&#9673;</span>
+                        <div>
+                            <span class="lab-kicker">Lab 08 &bull; 11 Exercises</span>
+                            <h2>JavaScript 1: Language Foundations</h2>
+                        </div>
+                    </div>
+                    <div class="lab-header-right">
+                        <span class="badge badge-lab08">Mở chi tiết</span>
+                        <span class="chevron" aria-hidden="true">&#9662;</span>
+                    </div>
+                </button>
+
+                <div class="lab-panel" id="lab08-panel">
+                    <div class="lab-panel-inner">
+                        <p class="lab-desc">
+                            Làm quen với cách nhúng JavaScript vào HTML, sử dụng Console, đối tượng có sẵn, mảng, hàm và đối tượng tự định nghĩa.
+                        </p>
+                        <ul class="exercise-grid">
+                            <li>
+                                <a href="Lab08/Exercise01/index.html">
+                                    <span class="ex-num">8.1</span>
+                                    <span class="ex-title">Enabling/Disabling JavaScript (Simulator)</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="Lab08/Exercise02/index.html">
+                                    <span class="ex-num">8.2</span>
+                                    <span class="ex-title">Embedded JavaScript</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="Lab08/Exercise03/index.html">
+                                    <span class="ex-num">8.3</span>
+                                    <span class="ex-title">External JavaScript</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="Lab08/Exercise04/index.html">
+                                    <span class="ex-num">8.4</span>
+                                    <span class="ex-title">Using Noscript</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="Lab08/Exercise05/index.html">
+                                    <span class="ex-num">8.5</span>
+                                    <span class="ex-title">Using the Browser Console</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="Lab08/Exercise06/index.html">
+                                    <span class="ex-num">8.6</span>
+                                    <span class="ex-title">Using Built-in JavaScript Objects</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="Lab08/Exercise07/index.html">
+                                    <span class="ex-num">8.7</span>
+                                    <span class="ex-title">Arrays &amp; 30-Day Calendar</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="Lab08/Exercise08/index.html">
+                                    <span class="ex-num">8.8</span>
+                                    <span class="ex-title">JavaScript Functions</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="Lab08/Exercise09/index.html">
+                                    <span class="ex-num">8.9</span>
+                                    <span class="ex-title">Functions as Objects</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="Lab08/Exercise10/index.html">
+                                    <span class="ex-num">8.10</span>
+                                    <span class="ex-title">Creating JavaScript Objects</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="Lab08/Exercise11/index.html">
+                                    <span class="ex-num">8.11</span>
+                                    <span class="ex-title">Arrays of Objects</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- LAB 09 -->
+            <section class="lab-card lab09-card" id="lab09">
+                <button type="button" class="lab-toggle" aria-expanded="false" aria-controls="lab09-panel">
+                    <div class="lab-header-left">
+                        <span class="lab-orbit lab09-orbit">&#9673;</span>
+                        <div>
+                            <span class="lab-kicker">Lab 09 &bull; 8 Exercises</span>
+                            <h2>JavaScript 2: DOM and Events</h2>
+                        </div>
+                    </div>
+                    <div class="lab-header-right">
+                        <span class="badge badge-lab09">Mở chi tiết</span>
+                        <span class="chevron" aria-hidden="true">&#9662;</span>
+                    </div>
+                </button>
+
+                <div class="lab-panel" id="lab09-panel">
+                    <div class="lab-panel-inner">
+                        <p class="lab-desc">
+                            Truy cập, duyệt cây và chỉnh sửa phần tử DOM; đăng ký sự kiện bằng <code>addEventListener()</code>, debug sự kiện và kiểm tra dữ liệu form.
+                        </p>
+                        <ul class="exercise-grid">
+                            <li>
+                                <a href="Lab09/Exercise01/index.html">
+                                    <span class="ex-num">9.1</span>
+                                    <span class="ex-title">Basic DOM Selection</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="Lab09/Exercise02/index.html">
+                                    <span class="ex-num">9.2</span>
+                                    <span class="ex-title">DOM Family Relations</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="Lab09/Exercise03/index.html">
+                                    <span class="ex-num">9.3</span>
+                                    <span class="ex-title">Modifying the DOM</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="Lab09/Exercise04/index.html">
+                                    <span class="ex-num">9.4</span>
+                                    <span class="ex-title">Simple Event Handling</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="Lab09/Exercise05/index.html">
+                                    <span class="ex-num">9.5</span>
+                                    <span class="ex-title">Responding to Load Events</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="Lab09/Exercise06/index.html">
+                                    <span class="ex-num">9.6</span>
+                                    <span class="ex-title">Debugging Events</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="Lab09/Exercise07/index.html">
+                                    <span class="ex-num">9.7</span>
+                                    <span class="ex-title">Working with Forms</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="Lab09/Exercise08/index.html">
+                                    <span class="ex-num">9.8</span>
+                                    <span class="ex-title">Form Validation</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- LAB 10 -->
+            <section class="lab-card lab10-card" id="lab10">
+                <button type="button" class="lab-toggle" aria-expanded="false" aria-controls="lab10-panel">
+                    <div class="lab-header-left">
+                        <span class="lab-orbit lab10-orbit">&#9673;</span>
+                        <div>
+                            <span class="lab-kicker">Lab 10 &bull; 10 Exercises</span>
+                            <h2>JavaScript 3: jQuery</h2>
+                        </div>
+                    </div>
+                    <div class="lab-header-right">
+                        <span class="badge badge-lab10">Mở chi tiết</span>
+                        <span class="chevron" aria-hidden="true">&#9662;</span>
+                    </div>
+                </button>
+
+                <div class="lab-panel" id="lab10-panel">
+                    <div class="lab-panel-inner">
+                        <p class="lab-desc">
+                            Sử dụng thư viện jQuery để chọn phần tử, xử lý sự kiện, chèn phần tử DOM, tạo hiệu ứng animation và gửi yêu cầu GET bất đồng bộ.
+                        </p>
+                        <ul class="exercise-grid">
+                            <li>
+                                <a href="Lab10/Exercise01/index.html">
+                                    <span class="ex-num">10.1</span>
+                                    <span class="ex-title">Set Up jQuery</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="Lab10/Exercise02/index.html">
+                                    <span class="ex-num">10.2</span>
+                                    <span class="ex-title">Basic Selectors</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="Lab10/Exercise03/index.html">
+                                    <span class="ex-num">10.3</span>
+                                    <span class="ex-title">Advanced Selectors</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="Lab10/Exercise04/index.html">
+                                    <span class="ex-num">10.4</span>
+                                    <span class="ex-title">jQuery Listeners</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="Lab10/Exercise05/index.html">
+                                    <span class="ex-num">10.5</span>
+                                    <span class="ex-title">Inserting DOM Elements</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="Lab10/Exercise06/index.html">
+                                    <span class="ex-num">10.6</span>
+                                    <span class="ex-title">Simple jQuery Animation</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="Lab10/Exercise07/index.html">
+                                    <span class="ex-num">10.7</span>
+                                    <span class="ex-title">More jQuery Animation</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="Lab10/Exercise08/index.html">
+                                    <span class="ex-num">10.8</span>
+                                    <span class="ex-title">Complex Animations</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="Lab10/Exercise09/index.html">
+                                    <span class="ex-num">10.9</span>
+                                    <span class="ex-title">GET Requests</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="Lab10/Exercise10/index.html">
+                                    <span class="ex-num">10.10</span>
+                                    <span class="ex-title">jqXHR Handling</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <p id="noResultsMsg" class="no-results" style="display: none;">
+                Không tìm thấy bài tập nào phù hợp với từ khóa của bạn.
+            </p>
+
+            <!-- PHẦN RÚT RA BÀI HỌC TỪ 3 LAB -->
+            <section class="lessons-section" id="lessons">
+                <div class="lessons-header">
+                    <span class="hero-tag">&#10022; Tổng kết hành trình</span>
+                    <h2>Bài học rút ra từ 3 Lab</h2>
+                    <p>Những kiến thức cốt lõi và kinh nghiệm thực hành quan trọng sau khi hoàn thành Lab 08, Lab 09 và Lab 10.</p>
+                </div>
+
+                <div class="lessons-grid">
+                    <article class="lesson-card lesson-lab08">
+                        <div class="lesson-badge">Lab 08 &bull; Foundations</div>
+                        <h3>Nắm vững nền tảng ngôn ngữ</h3>
+                        <ul>
+                            <li>Phân biệt cách nhúng JavaScript trực tiếp (embedded), file ngoài (external) và xử lý dự phòng với thẻ <code>&lt;noscript&gt;</code>.</li>
+                            <li>Sử dụng thành thạo Console (<code>log</code>, <code>warn</code>, <code>error</code>) để phát hiện nhanh lỗi cú pháp hoặc sai tên biến.</li>
+                            <li>Hiểu rõ sự khác nhau giữa <code>==</code> và <code>===</code>, phạm vi biến, cách tổ chức hàm và tạo đối tượng bằng literal hoặc constructor.</li>
+                        </ul>
+                    </article>
+
+                    <article class="lesson-card lesson-lab09">
+                        <div class="lesson-badge">Lab 09 &bull; DOM &amp; Events</div>
+                        <h3>Tương tác linh hoạt với DOM &amp; Sự kiện</h3>
+                        <ul>
+                            <li>Thay thế <code>document.write()</code> bằng các phương thức DOM chuẩn (<code>getElementById</code>, <code>querySelectorAll</code>, <code>createElement</code>, <code>appendChild</code>).</li>
+                            <li>Hiểu thời điểm tải DOM: luôn đặt script cuối trang hoặc lắng nghe sự kiện <code>window.load</code> trước khi truy cập phần tử.</li>
+                            <li>Sử dụng <code>addEventListener()</code> kết hợp <code>e.target</code>, <code>e.preventDefault()</code> để kiểm tra form và debug bằng Breakpoint.</li>
+                        </ul>
+                    </article>
+
+                    <article class="lesson-card lesson-lab10">
+                        <div class="lesson-badge">Lab 10 &bull; jQuery &amp; AJAX</div>
+                        <h3>Viết code gọn hơn và xử lý bất đồng bộ</h3>
+                        <ul>
+                            <li>Tận dụng cú pháp ngắn gọn của jQuery selector, method chaining và <code>$(function(){ ... })</code> để thao tác nhiều phần tử cùng lúc.</li>
+                            <li>Phân biệt rõ vị trí chèn DOM (<code>append/prepend</code> bên trong vs <code>before/after</code> bên ngoài) và các hiệu ứng <code>fade</code>, <code>slide</code>, <code>animate()</code>.</li>
+                            <li>Biết cách gửi yêu cầu GET bất đồng bộ với <code>$.get()</code> và quản lý trọn vẹn luồng thành công, lỗi, hoàn tất qua <code>.done()</code>, <code>.fail()</code>, <code>.always()</code>.</li>
+                        </ul>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container">
+                <p>JavaScript Labs &copy; <span id="currentYear"></span> &bull; [Nguyễn Minh Đăng]</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

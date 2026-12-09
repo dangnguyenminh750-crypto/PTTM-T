@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 24px;
+    color: #222;
+}
+
+.controls {
+    margin-bottom: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.controls button {
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.panel {
+    padding: 16px;
+    border: 2px dashed #2563eb;
+    border-radius: 8px;
+    background-color: #f8fafc;
+    max-width: 420px;
+}
+
+.inserted-img {
+    display: block;
+    margin: 8px 0;
+    border-radius: 6px;
+}

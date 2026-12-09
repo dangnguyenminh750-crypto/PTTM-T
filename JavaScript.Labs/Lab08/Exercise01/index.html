@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 8.1 – JavaScript Enable/Disable Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>JavaScript Enable/Disable Simulator</h1>
+        <p class="note">Lưu ý: Đây là chương trình giả lập trạng thái bật/tắt JavaScript trên giao diện.</p>
+
+        <!-- Khu vực hiển thị trạng thái -->
+        <div id="statusBox" class="status-box enabled">
+            <span id="statusIcon" class="status-icon">&#10004;</span>
+            <div>
+                <h2 id="statusTitle">JavaScript Enabled</h2>
+                <p id="statusMessage">JavaScript đang hoạt động bình thường.</p>
+            </div>
+        </div>
+
+        <!-- Nút chuyển đổi trạng thái -->
+        <button id="toggleBtn" class="toggle-btn" onclick="toggleJavaScript()">
+            Chuyển sang JavaScript Disabled
+        </button>
+
+        <!-- Kiểm tra trạng thái JavaScript thực tế của trình duyệt -->
+        <noscript>
+            <div class="noscript-warning">
+                Trình duyệt của bạn hiện đang tắt JavaScript thực tế!
+            </div>
+        </noscript>
+
+        <p class="back-link"><a href="../../index.html">&larr; Quay lại trang chủ</a></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
