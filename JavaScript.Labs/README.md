@@ -9,7 +9,8 @@
 - **Họ và tên:** Nguyễn Minh Đăng
 - **Mã số sinh viên:** 87243020288
 - **Lớp học phần:** [26C3INF50902701]
-- **GitHub Repository:** [Bổ sung đường dẫn GitHub]
+- **GitHub Repository:** [https://github.com/dangnguyenminh750-crypto/PTTM-T]
+- **GitPage** [https://dangnguyenminh750-crypto.github.io/PTTM-T/JavaScript.Labs/index.html]
 
 ## 3. Cấu trúc thư mục
 
